@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#141a43">
+  <meta name="description" content="Guía rápida de uso del prototipo DIVIXTLI.">
+  <title>DIVIXTLI | Guía rápida</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="fondo-ambiental" aria-hidden="true">
+    <span class="halo halo-a"></span>
+    <span class="halo halo-b"></span>
+  </div>
+
+  <header class="barra-superior" id="inicio">
+    <a class="marca-mini" href="#inicio" aria-label="Ir al inicio">
+      <img src="assets/logos/divixtli-texto.png" alt="DIVIXTLI">
+    </a>
+
+    <button class="boton-menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="menu-principal" id="menu-principal" aria-label="Navegación principal">
+      <a href="#inicio-rapido">Inicio rápido</a>
+      <a href="#pruebas">Pruebas</a>
+      <a href="#resultados">Resultados</a>
+      <a href="#ayuda">Ayuda</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero seccion">
+      <div class="hero-contenido revelar">
+        <p class="eyebrow">GUÍA RÁPIDA DE OPERACIÓN</p>
+        <h1>Todo lo necesario para comenzar.</h1>
+        <p class="hero-descripcion">Consulta las instrucciones básicas de preparación, uso del mando ejecución de pruebas y revisión de resultados.</p>
+        <div class="hero-acciones">
+          <a class="boton boton-principal" href="#inicio-rapido">Comenzar</a>
+          <a class="boton boton-secundario" href="#pruebas">Ver pruebas</a>
+        </div>
+        <p class="version">Prototipo DIVIXTLI · Hardware/Firmware 0.5</p>
+      </div>
+
+      <div class="hero-marca revelar" aria-hidden="true">
+        <img src="assets/logos/logo-divixtli.png" alt="">
+      </div>
+
+      <a class="indicador-scroll" href="#inicio-rapido" aria-label="Continuar a inicio rápido">
+        <span></span>
+      </a>
+    </section>
+
+    <section class="seccion seccion-contenido" id="inicio-rapido">
+      <div class="encabezado-seccion revelar">
+        <p class="eyebrow">01 · PREPARACIÓN</p>
+        <h2>Antes de comenzar</h2>
+        <p>Comprueba estos puntos antes de iniciar una sesión.</p>
+      </div>
+
+      <div class="rejilla-pasos">
+        <article class="tarjeta-glass paso revelar">
+          <span class="numero">01</span>
+          <h3>Coloca el equipo</h3>
+          <p>Instala el tablero sobre una superficie firme, sin luz solar directa ni reflejos intensos.</p>
+        </article>
+        <article class="tarjeta-glass paso revelar">
+          <span class="numero">02</span>
+          <h3>Enciende</h3>
+          <p>Enciende primero el tablero y después el mando inalámbrico.</p>
+        </article>
+        <article class="tarjeta-glass paso revelar">
+          <span class="numero">03</span>
+          <h3>Verifica conexión</h3>
+          <p>Espera el mensaje de conexión en la pantalla OLED y confirma el estado del mando en la interfaz.</p>
+        </article>
+        <article class="tarjeta-glass paso revelar">
+          <span class="numero">04</span>
+          <h3>Prepara al participante</h3>
+          <p>Mantén fija la distancia, explica el uso del botón y confirma qué estímulo debe responder.</p>
+        </article>
+      </div>
+
+      <div class="flujo revelar" aria-label="Flujo general de una sesión">
+        <span>Encender</span><i>→</i><span>Conectar</span><i>→</i><span>Seleccionar usuario</span><i>→</i><span>Elegir prueba</span><i>→</i><span>Realizar</span><i>→</i><span>Resultados</span>
+      </div>
+    </section>
+
+    <section class="seccion seccion-contenido" id="mando">
+      <div class="encabezado-seccion revelar">
+        <p class="eyebrow">02 · MANDO</p>
+        <h2>Señales básicas</h2>
+      </div>
+
+      <div class="rejilla-senales">
+        <article class="tarjeta-glass senal revelar">
+          <div class="pitidos"><span></span></div>
+          <div>
+            <h3>Pitido corto</h3>
+            <p>El mando detectó una pulsación o liberación.</p>
+          </div>
+        </article>
+        <article class="tarjeta-glass senal revelar">
+          <div class="pitidos"><span></span><span></span><span></span></div>
+          <div>
+            <h3>Tres pitidos</h3>
+            <p>Indican el inicio de la secuencia de prueba.</p>
+          </div>
+        </article>
+        <article class="tarjeta-glass senal revelar">
+          <div class="pitidos"><span></span><span></span></div>
+          <div>
+            <h3>Dos pitidos</h3>
+            <p>El botón ya puede presionarse nuevamente para continuar.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion seccion-contenido" id="pruebas">
+      <div class="encabezado-seccion revelar">
+        <p class="eyebrow">03 · PRUEBAS</p>
+        <h2>Instrucciones de uso</h2>
+        <p>Toca una prueba para desplegar sus indicaciones.</p>
+      </div>
+
+      <div class="acordeon">
+        <article class="acordeon-item tarjeta-glass revelar">
+          <button class="acordeon-boton" type="button" aria-expanded="true">
+            <span class="insignia">1×1</span>
+            <span class="acordeon-titulo"><strong>Estímulo 1 × 1</strong><small>Reacción ante un estímulo visual</small></span>
+            <span class="acordeon-icono" aria-hidden="true">+</span>
+          </button>
+          <div class="acordeon-panel abierto">
+            <ol>
+              <li>Presiona y mantén presionado el botón.</li>
+              <li>Escucha los tres pitidos de inicio.</li>
+              <li>Mantén el botón presionado mientras esperas.</li>
+              <li>Cuando aparezca la luz, suelta el botón lo más rápido posible.</li>
+              <li>Después de responder, espera los nuevos pitidos antes de volver a presionar.</li>
+            </ol>
+            <div class="regla-clave"><strong>Regla clave</strong><span>Presiona mientras esperas. Suelta únicamente cuando aparezca el estímulo.</span></div>
+          </div>
+        </article>
+
+        <article class="acordeon-item tarjeta-glass revelar">
+          <button class="acordeon-boton" type="button" aria-expanded="false">
+            <span class="insignia">◎</span>
+            <span class="acordeon-titulo"><strong>Estímulo específico</strong><small>Respuesta únicamente al color objetivo</small></span>
+            <span class="acordeon-icono" aria-hidden="true">+</span>
+          </button>
+          <div class="acordeon-panel">
+            <ol>
+              <li>Selecciona el color objetivo en la interfaz y explícalo al participante.</li>
+              <li>Presiona y mantén presionado el botón.</li>
+              <li>Después de los tres pitidos, observa los estímulos.</li>
+              <li>Si aparece el <strong>color objetivo</strong>, suelta el botón.</li>
+              <li>Si aparece el <strong>color no evaluado</strong>, continúa presionando hasta el siguiente estímulo.</li>
+              <li>Después de responder correctamente, espera los nuevos pitidos antes de volver a presionar.</li>
+            </ol>
+            <div class="regla-clave"><strong>Regla clave</strong><span>No responder al color no evaluado también forma parte de la prueba.</span></div>
+          </div>
+        </article>
+
+        <article class="acordeon-item tarjeta-glass revelar">
+          <button class="acordeon-boton" type="button" aria-expanded="false">
+            <span class="insignia">R/B</span>
+            <span class="acordeon-titulo"><strong>Entrenamiento antisupresivo</strong><small>Configuraciones rojo-verde y rojo-azul</small></span>
+            <span class="acordeon-icono" aria-hidden="true">+</span>
+          </button>
+          <div class="acordeon-panel">
+            <p>Selecciona la combinación de colores desde la interfaz y utiliza los filtros, duración y criterios definidos por el profesional responsable.</p>
+            <div class="regla-clave"><strong>Importante</strong><span>Este modo debe aplicarse conforme al protocolo definido por DIVIPRO.</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion seccion-contenido" id="resultados">
+      <div class="encabezado-seccion revelar">
+        <p class="eyebrow">04 · RESULTADOS</p>
+        <h2>Al terminar la sesión</h2>
+      </div>
+
+      <div class="panel-resultados tarjeta-glass revelar">
+        <div class="resultado-item"><span>TR</span><div><strong>Tiempo de reacción</strong><small>Revisa los indicadores registrados por la prueba.</small></div></div>
+        <div class="resultado-item"><span>✓</span><div><strong>Respuestas</strong><small>Comprueba aciertos, errores y precisión cuando corresponda.</small></div></div>
+        <div class="resultado-item"><span>↗</span><div><strong>Historial</strong><small>Compara sesiones únicamente bajo condiciones equivalentes.</small></div></div>
+      </div>
+
+      <p class="nota revelar">Los resultados del prototipo no deben utilizarse por sí solos para emitir diagnósticos clínicos.</p>
+    </section>
+
+    <section class="seccion seccion-contenido" id="ayuda">
+      <div class="encabezado-seccion revelar">
+        <p class="eyebrow">05 · AYUDA</p>
+        <h2>Solución rápida</h2>
+      </div>
+
+      <div class="rejilla-ayuda">
+        <article class="tarjeta-glass ayuda revelar"><h3>La página no abre</h3><p>Comprueba que el dispositivo esté conectado a la red correspondiente y vuelve a cargar la página.</p></article>
+        <article class="tarjeta-glass ayuda revelar"><h3>El mando no responde</h3><p>Verifica que esté encendido, con batería suficiente y que la pantalla OLED muestre conexión activa.</p></article>
+        <article class="tarjeta-glass ayuda revelar"><h3>No aparece un estímulo</h3><p>Permite que termine la secuencia, registra la incidencia y repite la prueba completa.</p></article>
+        <article class="tarjeta-glass ayuda revelar"><h3>¿Cancelar una prueba?</h3><p>Utiliza la opción de cancelar desde la interfaz y espera a que el sistema regrese al estado de selección.</p></article>
+      </div>
+    </section>
+
+    <section class="seccion seccion-contenido seccion-manual" id="manual-completo">
+      <div class="manual-cta tarjeta-glass revelar">
+        <div>
+          <p class="eyebrow">DOCUMENTACIÓN</p>
+          <h2>¿Necesitas más información?</h2>
+          <p>Consulta el manual completo para especificaciones, seguridad, mantenimiento, almacenamiento y procedimientos detallados.</p>
+        </div>
+        <a class="boton boton-principal" href="Manual_DIVIXTLI_v1.0.pdf" target="_blank" rel="noopener">Abrir manual completo</a>
+      </div>
+      <p class="aviso-archivo revelar">Para activar este botón en GitHub Pages, coloca <strong>Manual_DIVIXTLI_v1.0.pdf</strong> en la misma carpeta que <strong>index.html</strong>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <img src="assets/logos/divixtli-texto.png" alt="DIVIXTLI">
+    <p>DIVIPRO · Centro de Optometría Especializada</p>
+    <p>Guía rápida · Prototipo versión 0.5 · Agosto 2026</p>
+  </footer>
+
+  <button class="volver-arriba" type="button" aria-label="Volver arriba">↑</button>
+
+  <script src="app.js"></script>
+</body>
+</html>
